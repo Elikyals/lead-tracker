@@ -6,7 +6,6 @@ import { getDatabase,
     remove } from "https://www.gstatic.com/firebasejs/12.4.0/firebase-database.js";
 
 const firebaseConfig = {
-    // databaseURL: process.env.DATABASE_URL
     databaseURL: "https://leads-tracker--app-f19e6-default-rtdb.firebaseio.com/"
 }
 
